@@ -1,0 +1,14 @@
+https://jp.indeed.com/jobs?q=ML+engineer&l=&from=searchOnHP&vjk=f00e6993c4803dc9
+開発環境】
+
+言語:Python、SQL
+
+フレームワーク・ライブラリ:scikit-learn、LightGBM、PyTorch、PySpark
+
+データベース・DWH:Amazon Redshift、Amazon S3、Amazon DynamoDB
+
+インフラ:AWS(Amazon SageMaker、AWS Glue、Amazon Kinesis、Amazon EKS)
+
+ツール:GitHub、Jira、Slack、MLflow
+
+AIツール:GitHub Copilot、Claude

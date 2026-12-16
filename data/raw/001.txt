@@ -1,0 +1,16 @@
+https://www.dice.com/jobs?q=ML+Engineer&radius=30&radiusUnit=mi&selectedJobId=70e7c404-6f87-4bf6-975f-2d9834edb8e4
+7+ years advanced Python development.
+
+3+ years hands-on ML/AI experience, including production deployment and monitoring.
+
+3+ years LLM/SLM or agentic AI development, including RAG, embeddings, vector search, tool calling, guardrails, and evaluation.
+
+4+ years Azure, including 3+ years Azure Databricks or comparable Lakehouse platform.
+
+5+ years Apache Spark, distributed processing, data pipelines, and Lakehouse architecture.
+
+Strong ML modeling, feature engineering, tuning, validation, explainability, and model monitoring experience.
+
+Strong APIs, microservices, Git, CI/CD, automated testing, and containerization experience.
+
+Bachelor's/master's degree in Computer Science, Engineering, AI/ML, Data Science, or equivalent experience.

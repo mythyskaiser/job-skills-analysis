@@ -1,0 +1,13 @@
+https://www.dice.com/jobs?q=ML+Engineer&radius=30&radiusUnit=mi&selectedJobId=a604d210-53a1-4200-95e9-0f4db4831f56
+Advanced degree in Computer Science, Computer Information Systems, Electrical or Computer Engineering, or related field(s)
+Experience in designing or managing enterprise-level ML platforms and production-grade ML models at scale
+Familiarity with High Performance Computing hardware for ML (GPUs, TPUs), CUDA programming, and advanced ML optimization techniques and architectures
+Demonstrated ability to exercise judgement and critical thinking in a scientific discipline
+Experience implementing and guiding teams toward software development best practices
+Experience in SQL, NoSQL, Cypher and other big data querying languages
+Experience with big data frameworks (Hadoop, Spark, Flink etc.)
+Familiarity with data pipelining and streaming technologies (Apache Kafka, temporal, etc.)
+Demonstrated contributions to open-source software repositories (github, kaggle, etc.)
+Experience deploying ML models on cloud platforms (AWS, Azure, etc.)
+Domain expertise relevant to one or more customer organization mission areas (USSF, NRO, etc.)
+Active security clearance

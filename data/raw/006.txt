@@ -1,0 +1,11 @@
+https://jp.indeed.com/jobs?q=ML+engineer&l=&from=searchOnHP&vjk=34a11dbe610590ee
+望ましい経験・スキル
+・生成AIに関わる基礎知識(LLM, Prompt Engineering, LangChain, Responsible AI, AIエージェント、LLMOps/MLOps等)
+・生成AIを活用したアプリケーション開発(RAGアーキテクチャやエージェントフレームワークを利用した生成AIシステム開発、等)に関する知識と実務経験：OpenAI, Gemini, Claude, NVIDIA, LLMOps/MLOps, LangChain/LangGraph/LangSmith/LangFuse
+・データサイエンティストとしてデータ分析に関する知識と実務経験
+・PythonやJavaなどのプログラミング言語への精通と、ソリューション、フレームワーク、ライブラリ(例：TensorFlow、PyTorch、Keras)の実務経験
+・アジャイル開発に関する知識と実務経験
+・クラウドサービスおよびクラウドネイティブ技術に関する知識：Google, AWS, Azure
+・クラウドサービスを利用したスケーラブルで高可用性のAIソリューションを設計、実装、管理する能力
+・オフショア開発および開発管理に関する実務経験
+・英語(ビジネスレベル)
