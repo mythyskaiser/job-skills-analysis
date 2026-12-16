@@ -6,3 +6,4 @@
 ### Как отбирались вакансии
 Все вакансии джунские из разных стран, есть минимум 3 вакансии из Японии, брались работы с названием Junior по ML Engineering, Data AI Engineering.
 Требовния к опыту работы, считаются не очень релевантными. Главное навыки, которые необходимы знать и джунская ли это работа.
+Вакансии искались в Simplify, JobFound, Algomatic Careers, HERP, Recruit Direct Scout, JOIN, UNJobnet, Workable, S.i. Systems, freehire

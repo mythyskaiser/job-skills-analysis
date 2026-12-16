@@ -9,11 +9,11 @@ vacancies_text = []
 
 for vacancy_id in vacancies_table.index:
     file_path = f"{TXT_ROUTE}{vacancy_id}.txt"
-    try:
-        with open(file_path, "r", encoding="utf-8") as file:
-            text = file.read()
-            vacancies_text.append(text)
-    except FileNotFoundError:
-        print(f"File not found: {file_path}")
 
-print(vacancies_text)
+    with open(file_path, "r", encoding="utf-8") as file:
+        next(file,None)
+        text = file.read()
+        vacancies_text.append("".join(text.splitlines()))
+
+vacancies_table['text'] = vacancies_text
+vacancies_table.to_csv("data/vacancies.csv")
