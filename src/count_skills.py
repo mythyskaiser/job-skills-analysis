@@ -11,9 +11,10 @@ for vacancy_id in vacancies_table.index:
     file_path = f"{TXT_ROUTE}{vacancy_id}.txt"
 
     with open(file_path, "r", encoding="utf-8") as file:
+        #in there we have to have files where first row(0 by index) is filled by a link
         next(file,None)
         text = file.read()
-        vacancies_text.append("".join(text.splitlines()))
+        vacancies_text.append(" ".join(text.splitlines()))
 
 vacancies_table['text'] = vacancies_text
-vacancies_table.to_csv("data/vacancies.csv")
+vacancies_table.to_csv("data/processed/vacancies.csv")
