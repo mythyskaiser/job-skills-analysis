@@ -1,5 +1,5 @@
 import pandas as pd
-
+from pathlib import Path
 TXT_ROUTE = "data/raw/"
 VACANCIES_ROUTE = "data/vacancies.csv"
 
@@ -17,4 +17,6 @@ for vacancy_id in vacancies_table.index:
         vacancies_text.append(" ".join(text.splitlines()))
 
 vacancies_table['text'] = vacancies_text
+
+Path("data/processed").mkdir(parents=True, exist_ok=True)
 vacancies_table.to_csv("data/processed/vacancies.csv")
