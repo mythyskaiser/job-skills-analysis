@@ -1,51 +1,16 @@
-https://www.dice.com/jobs?q=ML+Engineer&radius=30&radiusUnit=mi&selectedJobId=ace44a8b-51e9-4ff5-94c6-ed0669c4f684&page=2
-Knowledge Management
-Large Language Models (LLMs)
-Analytical Skill
-Analytics
-Writing
-Python
-Version Control
-Git
-Testing
-Continuous Integration
-Continuous Delivery
-Workflow
-Generative Artificial Intelligence (AI)
-Prompt Engineering
-LangChain
-Performance Monitoring
-Evaluation
-Extract
-Transform
-Load
-ELT
-Agile
-WAR
-IC
-Integrated Circuit
-Internal Communications
-Aerospace
-Logistics
-Acquisition
-Cloud Computing
-Databricks
-Amazon SageMaker
-Machine Learning (ML)
-scikit-learn
-PyTorch
-Dashboard
-Communication
-Security Clearance
-Finance
-Professional Development
-SAP BASIS
-Recruiting
-Biometrics
-Fraud
-Artificial Intelligence
-Effective Communication
-Leadership
-Collaboration
-Law
+https://simplify.jobs/p/20eef2b5-2b76-436c-be94-9a14b28c9a90
+B.S. in Computer Science, Electrical Engineering, Mathematics, or a related field
+Strong programming skills in Python
+Solid foundation in machine learning, linear algebra, probability, and numerical computing
+Hands-on experience with PyTorch, TensorFlow, or JAX
+Working knowledge of transformer architectures and the LLM training or inference pipeline
+Ability to design clean experiments, interpret results honestly, and communicate findings clearly
 
+Nice to Have
+M.S. or Ph.D. in Computer Science, Electrical Engineering, or a related field
+Research or internship experience in LLM training, post-training, or inference
+Experience with speculative decoding, distillation, quantization, sparsity, or other efficiency techniques
+Experience building agentic systems, tool-calling pipelines, or LLM evaluation harnesses
+Familiarity with reinforcement learning or preference optimization (RLHF, DPO, GRPO, reward modeling)
+Experience with distributed training frameworks (FSDP, DeepSpeed, Megatron) or inference frameworks (vLLM, SGLang, TensorRT-LLM)
+Publications at major ML venues (NeurIPS, ICML, ICLR, ACL, EMNLP) or open-source contributions

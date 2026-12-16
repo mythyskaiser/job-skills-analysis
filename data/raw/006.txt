@@ -1,11 +1,16 @@
-https://jp.indeed.com/jobs?q=ML+engineer&l=&from=searchOnHP&vjk=34a11dbe610590ee
-望ましい経験・スキル
-・生成AIに関わる基礎知識(LLM, Prompt Engineering, LangChain, Responsible AI, AIエージェント、LLMOps/MLOps等)
-・生成AIを活用したアプリケーション開発(RAGアーキテクチャやエージェントフレームワークを利用した生成AIシステム開発、等)に関する知識と実務経験：OpenAI, Gemini, Claude, NVIDIA, LLMOps/MLOps, LangChain/LangGraph/LangSmith/LangFuse
-・データサイエンティストとしてデータ分析に関する知識と実務経験
-・PythonやJavaなどのプログラミング言語への精通と、ソリューション、フレームワーク、ライブラリ(例：TensorFlow、PyTorch、Keras)の実務経験
-・アジャイル開発に関する知識と実務経験
-・クラウドサービスおよびクラウドネイティブ技術に関する知識：Google, AWS, Azure
-・クラウドサービスを利用したスケーラブルで高可用性のAIソリューションを設計、実装、管理する能力
-・オフショア開発および開発管理に関する実務経験
-・英語(ビジネスレベル)
+https://www.unjobnet.org/jobs/detail/eumetsat-vn-2654-junior-machine-learning-engineer-for-earth-observation-90188395
+University degree in data science (AI/ML), remote sensing, physics, computer science or another relevant discipline
+Solid understanding of ML algorithms and data science
+Familiarity with geospatial data
+Python and ML / data-handling libraries (PyTorch, scikit-learn, TensorFlow, Keras)
+Hands-on experience with Linux
+Curious, explorative mindset with an appetite for implementation and experimentation
+Strong work discipline and persistence
+Autonomous learning, interpersonal and teamwork skills
+
+Nice to Have
+Software engineering knowledge, ideally in a cloud-based context
+Familiarity with Earth observation and meteorological data and formats
+Knowledge of atmospheric remote sensing techniques
+Knowledge of cloud-optimised data formats
+Experience working with data cubes

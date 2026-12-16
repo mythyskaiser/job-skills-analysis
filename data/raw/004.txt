@@ -1,8 +1,22 @@
-https://jp.indeed.com/jobs?q=ML+engineer&l=&from=searchOnHP&vjk=9b407400d696f137
-Requires a minimum of 10 years of related experience; or a minimum of 8 years of related experience with a Bachelor’s degree; or 6 years and a Master’s degree; or a PhD with 3 years experience.
-Technical background with a excellent understanding of software development teams and how ML engineers, applied scientists, and data analysts work, with a focus on delivering an exceptional developer experience for teams building products on platform capabilities.
-Product management experience supporting data platforms, feature platforms, or ML infrastructure, or working in close partnership with teams responsible for those technologies.
-Proven discovery skills, including gathering requirements across multiple teams and translating ambiguity into clear problem statements, priorities, and product direction.
-Working knowledge of the ML lifecycle, feature platform concepts, and the use cases enabled by data, feature, and ML infrastructure platforms.
-Understanding of platform trade-offs, including performance, latency, scalability, and cost, and the ability to apply those considerations to product decisions.
-Excellent written and verbal communication skills in English, a data-driven mindset, comfort operating in ambiguous environments, and working knowledge of privacy and data governance frameworks, including PII, GDPR, and CCPA.
+https://directscout.recruit.co.jp/job_descriptions/8710539
+以下のいずれかの経験（いずれか必須）
+システム開発経験1年
+SQLを使用したデータ処理の業務経験
+業務でのデータ分析・活用経験
+SAS、Python、R、Tableau、SPSSなどのデータ分析言語・ツールの使用経験
+
+開発環境/使用ツール
+AWS
+GCP
+Azure
+Tableau
+SAS
+SPSS
+Oracle Database
+SQL Server
+MySQL
+PostgreSQL
+Google Analytics
+SQL
+Python
+R

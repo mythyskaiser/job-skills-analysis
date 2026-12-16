@@ -1,59 +1,10 @@
-https://www.dice.com/jobs?q=ML+Engineer&radius=30&radiusUnit=mi&selectedJobId=a3547b40-ccf7-40f2-9a3c-b2d5d5997d42&page=2
+https://www.sisystems.com/jobs/junior-data-analyst-2-4-years-to-build-reporting-and-analytics-using-sql-power-bi-python-and-bigquery-41590/330032003700300035003400/
+2-4 years of hands-on experience as a Data Analyst or Reporting Analyst
+SQL for querying large datasets
+Power BI and building dashboards
+Working in Agile teams with Jira and Confluence
+Exposure to Python, BigQuery or similar cloud data warehousing
 
-Job Details
-Skills
-SQL
-Generative Artificial Intelligence (AI)
-Open Source
-Emerging Technologies
-Marketing
-Messaging
-Data Engineering
-Data Science
-Modeling
-Writing
-Collaboration
-Agile
-Art
-Big Data
-Continuous Integration and Development
-Automated Testing
-Programming Languages
-Scala
-Statistics
-Economics
-Operations Research
-Analytics
-Python
-Java
-Golang
-C++
-PyTorch
-TensorFlow
-Pandas
-NumPy
-scikit-learn
-Apache Spark
-Artificial Intelligence
-Cloud Computing
-Amazon Web Services
-Google Cloud
-Google Cloud Platform
-Microsoft Azure
-Kubernetes
-Computer Science
-Electrical Engineering
-Mathematics
-Algorithms
-Software Development
-Version Control
-Continuous Integration
-Continuous Delivery
-Testing
-Incident Management
-Management
-Regression Analysis
-Clustering
-Training
-IT Management
-Machine Learning (ML)
+Nice to Have
+Fraud analytics, CIAM, or cybersecurity analytics experience
+Experience at a global financial institution or in a large-scale data environment

@@ -1,9 +1,12 @@
-https://jp.indeed.com/jobs?q=ML+engineer&l=&from=searchOnHP&vjk=ff72448b3f67fa10
-求める人材
-最新のAI技術への好奇心と、実用的なシステムをつくり上げるエンジニアリングへのこだわりを持ち、技術を通じて新たな価値を生み出すことを楽しめる方。
+https://join.com/companies/sinnkontorde/16884336-junior-machine-learning-engineer-m-w-d-tegtmeier-internet-solutions-gmbh
+Degree in Computer Science, Data Science, Business Informatics, Mathematics, Statistics or a related field, or equivalent practical experience (personal projects count)
+First hands-on experience from internships, working student jobs, a thesis, or personal projects; years of professional experience not required
+Confident Python skills
+Git and clean, traceable code
+Familiarity with classification, time series, and clustering
+Daily work with AI coding agents (Claude Code, Codex) and reviewing their output
+German C1 and English B2
 
-・新しいAI技術や開発手法を積極的に学び、実際のシステム開発へ応用できる方
-・技術的な実現可能性だけでなく、品質・保守性・拡張性まで考えて開発できる方
-・曖昧な仕様や未知の技術課題に対して、自ら調査・検証し、解決策を見つけられる方
-・コンサルタントやFDEと連携し、顧客の業務要件を技術的な視点から具体化できる方
-・自ら設計・実装したシステムが実際に使われ、改善されていく過程にやりがいを感じる方
+Nice to Have
+First experience with LLMs, embeddings, or agents (tool calling, MCP)
+Experience as a tutor

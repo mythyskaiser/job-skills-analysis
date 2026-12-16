@@ -1,13 +1,16 @@
-https://www.dice.com/jobs?q=ML+Engineer&radius=30&radiusUnit=mi&selectedJobId=a604d210-53a1-4200-95e9-0f4db4831f56
-Advanced degree in Computer Science, Computer Information Systems, Electrical or Computer Engineering, or related field(s)
-Experience in designing or managing enterprise-level ML platforms and production-grade ML models at scale
-Familiarity with High Performance Computing hardware for ML (GPUs, TPUs), CUDA programming, and advanced ML optimization techniques and architectures
-Demonstrated ability to exercise judgement and critical thinking in a scientific discipline
-Experience implementing and guiding teams toward software development best practices
-Experience in SQL, NoSQL, Cypher and other big data querying languages
-Experience with big data frameworks (Hadoop, Spark, Flink etc.)
-Familiarity with data pipelining and streaming technologies (Apache Kafka, temporal, etc.)
-Demonstrated contributions to open-source software repositories (github, kaggle, etc.)
-Experience deploying ML models on cloud platforms (AWS, Azure, etc.)
-Domain expertise relevant to one or more customer organization mission areas (USSF, NRO, etc.)
-Active security clearance
+https://herp.careers/careers/companies/athenatech/jobs/YcbYmtdKeXor
+Pythonでの機械学習・深層学習の実装経験（実務・研究・インターン問わず、目安1年以上）
+PyTorch、TensorFlow、scikit-learnなどを用いたモデル構築・評価の経験
+評価指標、過学習、データ分割など機械学習の基礎知識
+フルタイム勤務が可能（1日8時間・週5日）
+
+Nice to Have
+機械学習・深層学習を用いたプロダクト開発の実務経験
+生成AI・LLMの研究または実装経験
+Llama、Qwenなどのローカル（オープン）LLMの運用経験
+オンプレミス環境またはクラウド（AWS、GCP）の利用経験
+API・バックエンド・データ基盤と連携した開発経験
+Linux、Git、Dockerを用いた開発経験
+強化学習、時系列予測、数理最適化、需要予測の研究・実装経験
+情報セキュリティ・AIセキュリティへの関心・学習経験
+学会発表・論文執筆など機械学習分野の研究経験

@@ -1,14 +1,14 @@
-https://jp.indeed.com/jobs?q=ML+engineer&l=&from=searchOnHP&vjk=f00e6993c4803dc9
-開発環境】
+https://apply.workable.com/providius/jobs/view/F1ED152E27
+0-2 years of experience in machine learning, or strong academic or project experience
+Programming in Python
+Solid grounding in machine learning fundamentals
+Willingness to work with real-world, imperfect data
+Strong problem-solving ability and desire to learn
+Ability to take direction and incorporate feedback
+Clear communication in a team environment
 
-言語:Python、SQL
-
-フレームワーク・ライブラリ:scikit-learn、LightGBM、PyTorch、PySpark
-
-データベース・DWH:Amazon Redshift、Amazon S3、Amazon DynamoDB
-
-インフラ:AWS(Amazon SageMaker、AWS Glue、Amazon Kinesis、Amazon EKS)
-
-ツール:GitHub、Jira、Slack、MLflow
-
-AIツール:GitHub Copilot、Claude
+Nice to Have
+Coursework, internships, or projects in anomaly detection, time series, or behavioral modeling
+Exposure to streaming or telemetry data
+Familiarity with common ML libraries and tooling
+Experience contributing to a shared codebase

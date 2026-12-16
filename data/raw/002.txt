@@ -1,19 +1,12 @@
-https://www.dice.com/jobs?q=ML+Engineer&radius=30&radiusUnit=mi&selectedJobId=dabab267-0a76-455e-9ada-8deb69a33c9a
-M.S. or Ph.D. in Machine Learning, Computer Science, Robotics, Electrical Engineering, or a related field, or equivalent practical experience.
-5+ years of industry experience building production-grade ML or computer vision systems, with a record of leading technical projects.
-Expert-level Python and PyTorch. Experience with large-scale distributed training is highly preferred.
-Deep hands-on expertise with Vision Transformers and transformer-based perception architectures, such as BEV and query-based detection, and temporal modeling.
-Demonstrated ownership of ML data pipelines: curation, labeling and auto-labeling, synthetic data, and robust evaluation frameworks.
-Strong foundation in linear algebra, 3D geometry, optimization, algorithms, and data structures.
-Clear communicator who can explain tradeoffs, build consensus, and work effectively across teams.
-Motivated to take ambiguous problems from research through validation to a shipped product.
-Hands-on approach: you spot gaps, write critical-path code, and fill technical voids where needed.
+https://jobs.algomatic.jp/15b9a86da3018021a50fc93d72759cea
+コンピュータサイエンス等の修士号・博士号、または関連分野での実務経験2年以上
+PyTorchなどを用いたモデル構築経験
+論文を読んで手法の仕組みを理解できる
+機械学習関連のプロジェクト経験（インターン、卒論・修論などの学業プロジェクトも可）
+チームと連携してプロジェクトを推進するコミュニケーション力
+生成AI分野への熱意
 
 Nice to Have
-Experience with pretraining and foundation models, such as self-supervised or masked pretraining, contrastive learning, scaling large models, and fine-tuning or adapting them to downstream tasks.
-Familiarity with vision-language models and the ability to transfer their techniques (grounding, open-vocabulary recognition, distillation) to perception.
-Experience with multi-sensor fusion (camera, radar, lidar).
-Experience with autonomous driving, ADAS, or other safety-critical robotics perception stacks.
-Experience deploying models on embedded or real-time compute (TensorRT, quantization, latency and memory profiling).
-Experience with sensor calibration, end-to-end learning for driving, or 4D and occupancy representations.
-Publications or open-source contributions in perception or foundation models.
+生成AI・LLM関連技術の知識
+Webアプリケーションの開発経験
+OSSや技術コミュニティへの貢献経験
