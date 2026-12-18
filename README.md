@@ -14,3 +14,17 @@
 ### txt
 Каждый txt файл имеет первую строку link, который по смыслу отсылает к оригиналу вакансии, и мой скрипт src/count_skills.py игнорирует первую строку.
 И важно, чтобы там была ссылка, чтобы мы не потеряли информацию
+
+
+## Как запустить
+
+### Версии
+Python3.12+
+
+### Пример запуска на Linux
+```
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+src/count_skills.py
+```
