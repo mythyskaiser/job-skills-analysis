@@ -26,5 +26,5 @@ Python3.12+
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-src/count_skills.py
+python src/count_skills.py
 ```
