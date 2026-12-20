@@ -16,18 +16,17 @@ def has_skill(text:str, skill:str) -> bool:
     pattern = rf"(?<!\w){escaped}(?!\w)"
     return bool(re.search(pattern, text, flags=re.IGNORECASE | re.ASCII))
 
-def barchart_skills(skills_dict: dict):
+def barchart_skills(skills_col: dict):
     '''
     Func that does an barchart of skills by including into an vacancies text
     '''
-    skills_dict_copy = skills_dict.copy()
-    skills_dict_barchart = dict(sorted(skills_dict_copy.items(), key=lambda item: item[1]))
     fig, ax = plt.subplots()
-    bars = ax.barh(skills_dict_barchart.keys(), skills_dict_barchart.values(), color = 'orange', height = 0.6)
+    bars = ax.barh(skills_col.index, skills_col.values, color = 'orange', height = 0.6)
     ax.bar_label(bars, padding=3)
+    ax.invert_yaxis()
 
     ax.set_xlabel('Кол-во вакансий по навыкам')
-    ax.set_title(f'Востребованность навыка в ML из {len(vacancies_table_raw)} собранных вакансий в job-агрегаторах')
+    ax.set_title(f'Востребованность навыка в ML-Junior из {len(skills_col)} собранных вакансий в job-агрегаторах')
 
     Path("reports").mkdir(parents=True, exist_ok=True)
     fig.savefig("reports/skills.png", dpi=300, bbox_inches = "tight")
@@ -89,6 +88,7 @@ for vacancy_id in vacancies_table.index:
             skills_counted[skill] = skills_counted.get(skill, 0)
 
 skills_counted_pandas_col = pd.Series(skills_counted, name = "Count of skills").sort_values(ascending=False)
+print(skills_counted_pandas_col)
 
 #getting an barchart of skills by what counted
-barchart_skills(skills_counted)
+barchart_skills(skills_counted_pandas_col)
