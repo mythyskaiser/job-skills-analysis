@@ -16,7 +16,7 @@ def has_skill(text:str, skill:str) -> bool:
     pattern = rf"(?<!\w){escaped}(?!\w)"
     return bool(re.search(pattern, text, flags=re.IGNORECASE | re.ASCII))
 
-def barchart_skills(skills_col: dict):
+def barchart_skills(skills_col: pd.Series, counts_of_vacancies: int):
     '''
     Func that does an barchart of skills by including into an vacancies text
     '''
@@ -26,7 +26,7 @@ def barchart_skills(skills_col: dict):
     ax.invert_yaxis()
 
     ax.set_xlabel('Кол-во вакансий по навыкам')
-    ax.set_title(f'Востребованность навыка в ML-Junior из {len(skills_col)} собранных вакансий в job-агрегаторах')
+    ax.set_title(f'Востребованность навыка в ML-Junior из {counts_of_vacancies} собранных вакансий в job-агрегаторах')
 
     Path("reports").mkdir(parents=True, exist_ok=True)
     fig.savefig("reports/skills.png", dpi=300, bbox_inches = "tight")
@@ -91,4 +91,4 @@ skills_counted_pandas_col = pd.Series(skills_counted, name = "Count of skills").
 print(skills_counted_pandas_col)
 
 #getting an barchart of skills by what counted
-barchart_skills(skills_counted_pandas_col)
+barchart_skills(skills_counted_pandas_col, len(vacancies_table))
