@@ -1,19 +1,43 @@
 import pandas as pd
 from pathlib import Path
 import re
+import matplotlib.pyplot as plt
 
 TXT_ROUTE = "data/raw/"
+DATA_PROCESSED = "data/processed"
 VACANCIES_RAW_ROUTE = "data/vacancies.csv"
 VACANCIES_PROCESSED_ROUTE = "data/processed/vacancies_processed.csv"
 
 def has_skill(text:str, skill:str) -> bool:
+    '''
+    Func that checks does skill include into a text, return True or False
+    '''
     escaped = re.escape(skill) #it does need to words who has special symbols
     pattern = rf"(?<!\w){escaped}(?!\w)"
     return bool(re.search(pattern, text, flags=re.IGNORECASE | re.ASCII))
 
-vacancies_table_raw = pd.read_csv(VACANCIES_RAW_ROUTE, index_col='id')
+def hist_skills(skills_dict: dict):
+    '''
+    Func that does an histogram of skills by including into an vacancies text
+    '''
+    skills_dict_copy = skills_dict.copy()
+    skills_dict_hist = dict(sorted(skills_dict_copy.items(), key=lambda item: item[1]))
+    print(skills_dict_hist)
+    fig, ax = plt.subplots()
+    bars = ax.barh(skills_dict_hist.keys(), skills_dict_hist.values(), color = 'orange', height = 0.6)
+    ax.bar_label(bars, padding=3)
+
+    ax.set_xlabel('Кол-во вхождений навыков по вакансиям')
+    ax.set_title('Востребованность навыка')
+
+    Path("reports").mkdir(parents=True, exist_ok=True)
+    fig.savefig("reports/skills.png", dpi=300, bbox_inches = "tight")
+    plt.close(fig)
+
 
 # Adding text column in the vacancies.csv
+vacancies_table_raw = pd.read_csv(VACANCIES_RAW_ROUTE, index_col='id')
+
 vacancies_text = []
 for vacancy_id in vacancies_table_raw.index:
     file_path = f"{TXT_ROUTE}{vacancy_id}.txt"
@@ -25,10 +49,10 @@ for vacancy_id in vacancies_table_raw.index:
         vacancies_text.append(" ".join(text.splitlines()))
 
 vacancies_table_raw['text'] = vacancies_text
-Path("data/processed").mkdir(parents=True, exist_ok=True)
+Path(DATA_PROCESSED).mkdir(parents=True, exist_ok=True)
 vacancies_table_raw.to_csv(VACANCIES_PROCESSED_ROUTE)
 
-## Counting an certain Skills amount
+# Counting an certain Skills amount
 skills = [
     "Python",
     "PyTorch",
@@ -58,12 +82,14 @@ skills = [
 vacancies_table = pd.read_csv(VACANCIES_PROCESSED_ROUTE, index_col='id')
 skills_counted = {}
 for vacancy_id in vacancies_table.index:
-    vacancy_text = vacancies_table.loc[vacancy_id, 'text'].lower()
+    vacancy_text = vacancies_table.loc[vacancy_id, 'text']
     for skill in skills:
         if has_skill(vacancy_text, skill):
             skills_counted[skill] = skills_counted.get(skill, 0) + 1
-
-print(skills_counted)
+        else:
+            skills_counted[skill] = skills_counted.get(skill, 0)
 
 skills_counted_pandas_col = pd.Series(skills_counted, name = "Count of skills").sort_values(ascending=False)
-print(skills_counted_pandas_col)
+
+#getting an hist of skills by what counted
+hist_skills(skills_counted)
