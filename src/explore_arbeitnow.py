@@ -4,10 +4,9 @@ from pathlib import Path
 import os
 import json
 
+SNAPSHOT_DATE = "2026-12-23"
 
-date = str(input())
-
-PATH_JSON = f"data/raw_api/arbeitnow_page_{date}.json"
+PATH_JSON = f"data/raw_api/arbeitnow_page_{SNAPSHOT_DATE}.json"
 # print(os.path.exists(PATH_JSON)) # True
 
 with open(PATH_JSON, "r", encoding="utf-8") as f:
@@ -18,8 +17,11 @@ data = pd.DataFrame(raw_data["data"])
 print(data.columns)
 print(data.shape)
 
-mask_junior = data["title"].str.contains(("junior"), case=False, na=False)
-mask_data_ml = data["title"].str.contains(("data|ml"), case=False, na=False)
+junior_synonims = (
+    r"\b(?:junior|internship|intern|trainee|graduate|entry level|working student|werkstudent|praktikum|praktikant|berufseinsteiger|einsteiger|absolvent)\b"
+)
+mask_junior = data["title"].str.contains((junior_synonims), case=False, na=False)
+mask_data_ml = data["title"].str.contains((r"\b(?:data|ml|machine learning)\b"), case=False, na=False)
 mask_mldata_junior = mask_junior & mask_data_ml
 print("Data/ML vacancies amount(by title):", mask_data_ml.sum())
 print("Junior vacancies amount(by title):", mask_junior.sum())
