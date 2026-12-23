@@ -31,6 +31,6 @@ else:
     with open(FILE_PATH, "w", encoding="utf-8") as f:
         json.dump(res_json, f, ensure_ascii=False, indent=4)
 
-    slugs = [d.get("slug") for d in res_json["data"]]
+    slugs = [d["slug"] for d in res_json["data"]]
     print(slugs)
     print(len(res_json["data"]))
