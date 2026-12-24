@@ -3,34 +3,46 @@ from pathlib import Path
 import requests
 from datetime import date
 import os
+import random
+import time
 
-
-
+pages = 10
 today = date.today()
 
-PARSED_JSON = "data/raw_api/"
-FILE_PATH = f"{PARSED_JSON}arbeitnow_page_{today}.json"
+
+PARSED_JSON = f"data/raw_api/{today}/"
 Path(PARSED_JSON).mkdir(parents=True, exist_ok=True)
 
-
 # parsing our vacancies
-if os.path.exists(FILE_PATH):
-    print("today's file already exists")
-    pass
+link_next = "https://www.arbeitnow.com/api/job-board-api"
+for page in range(pages):
+    if link_next == "":
+        break
+    FILE_PATH = f"{PARSED_JSON}arbeitnow_page_{today}_page{page+1}.json"
 
-else:
-    res = requests.get('https://www.arbeitnow.com/api/job-board-api')
-    res.raise_for_status()
-    res_json = res.json()
-# print(res) # <Response [200]>
-# print(res_json) # json file
-# print(type(res_json)) # <class 'list'>
-# print(res_json.keys()) # dict_keys(['data', 'links, 'meta'])
-# print(type(res_json["data"])) # <class 'list'>
-# print(res_json["data"]) # data's
-    with open(FILE_PATH, "w", encoding="utf-8") as f:
-        json.dump(res_json, f, ensure_ascii=False, indent=4)
+    if os.path.exists(FILE_PATH):
+        print(f"{FILE_PATH} already exists")
+        continue
+    else:
+        res = requests.get(link_next)
+        res.raise_for_status()
+        res_json = res.json()
+        # print(res) # <Response [200]>
+        # print(res_json) # json file
+        # print(type(res_json)) # <class 'list'>
+        # print(res_json.keys()) # dict_keys(['data', 'links, 'meta'])
+        # print(type(res_json["data"])) # <class 'list'>
+        # print(res_json["data"]) # data's
+        with open(FILE_PATH, "w", encoding="utf-8") as f:
+            json.dump(res_json, f, ensure_ascii=False, indent=4)
+        slugs = [d["slug"] for d in res_json["data"]]
+        print(slugs)
+        print(len(res_json["data"]))
 
-    slugs = [d["slug"] for d in res_json["data"]]
-    print(slugs)
-    print(len(res_json["data"]))
+        #arbeitnow json link getting without changing url manually, only through API
+        link_next = res_json["links"]["next"]
+        # print(res_json["meta"]["current_page_url"], "actual", page) # https://www.arbeitnow.com/api/job-board-api?page=1 actual 0
+        #delay for not spaming an API
+        if page < pages - 1:
+            delay = random.uniform(2.0, 3.0)
+            time.sleep(delay)
