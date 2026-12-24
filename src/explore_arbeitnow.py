@@ -17,6 +17,8 @@ data = pd.DataFrame(raw_data["data"])
 print(data.columns)
 print(data.shape)
 
+
+#german words are usually made like a puzzle = A + B = AB, for that we do another mask
 junior_synonims = (
     r"\b(?:junior|internship|intern|trainee|graduate|entry level|working student)\b"
 )
