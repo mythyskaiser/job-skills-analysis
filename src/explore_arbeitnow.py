@@ -53,4 +53,6 @@ print("Data/ML Junior vacancies amount(by title):", mask_mldata_junior.sum())
 
 # print(data[mask_data_ml]["title"])
 # print(data[mask_junior]["title"])
-print(data[mask_mldata_junior][['title','company_name','location']])
+# print(data[mask_mldata_junior][['slug', 'title', 'company_name', 'location']])
+# print(data[mask_mldata_junior].loc[754, 'description'])
+data[mask_mldata_junior][['slug', 'title', 'company_name', 'location']].to_csv("data/arbeitnow_labels.csv", index_label="id")
