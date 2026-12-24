@@ -24,7 +24,7 @@ for page in range(1, pages + 1):
         "page": page
     }
 
-    if link_next == None:
+    if link_next is None:
         break
 
     if os.path.exists(FILE_PATH):

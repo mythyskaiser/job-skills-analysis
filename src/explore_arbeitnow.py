@@ -4,21 +4,23 @@ from pathlib import Path
 import os
 import json
 
+pd.set_option('display.max_colwidth', None)
+pd.set_option('display.max_columns', None)
+
 SNAPSHOT_DATE = "2026-12-24"
-DATA_RAW_API = "data/raw_api/"
+DATA_RAW_API = Path(f"data/raw_api/{SNAPSHOT_DATE}")
+pages_num = 10
 
 data = pd.DataFrame()
-print(len(os.listdir(f"{DATA_RAW_API}{SNAPSHOT_DATE}")))
-for page in range(1,len(os.listdir(f"{DATA_RAW_API}{SNAPSHOT_DATE}"))+1):
-    PATH_JSON = f"{DATA_RAW_API}{SNAPSHOT_DATE}/arbeitnow_page{page}.json"
-    if os.path.exists(PATH_JSON):
-        with open(PATH_JSON, "r", encoding="utf-8") as f:
-            raw_data = json.load(f)
-        raw_data_df = pd.DataFrame(raw_data["data"])
-        print(raw_data_df.shape)
-        data = pd.concat([data, raw_data_df], ignore_index=True)
-    else:
-        print(f"There is no a file: {PATH_JSON}")
+pages = list(DATA_RAW_API.glob("arbeitnow_page*.json"))
+if len(pages) != pages_num:
+    raise ValueError(f"There is {pages_num-len(pages)} (+lost/-added) data")
+for page in pages:
+    with open(page, "r", encoding="utf-8") as f:
+        raw_data = json.load(f)
+    raw_data_df = pd.DataFrame(raw_data["data"])
+    print(raw_data_df.shape)
+    data = pd.concat([data, raw_data_df], ignore_index=True)
 print(data.columns)
 print("Before dropping duplicates the shape:", data.shape)
 data = data.drop_duplicates(subset=["slug"])
@@ -49,6 +51,6 @@ print("Data/ML vacancies amount(by title):", mask_data_ml.sum())
 print("Junior vacancies amount(by title):", mask_junior.sum())
 print("Data/ML Junior vacancies amount(by title):", mask_mldata_junior.sum())
 
-print(data[mask_data_ml]["title"])
-print(data[mask_junior]["title"])
-print(data[mask_mldata_junior]["title"])
+# print(data[mask_data_ml]["title"])
+# print(data[mask_junior]["title"])
+print(data[mask_mldata_junior][['title','company_name','location']])
