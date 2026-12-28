@@ -1,3 +1,4 @@
 .venv/
 data/processed/
 data/raw_api
+src/__pycache__/
