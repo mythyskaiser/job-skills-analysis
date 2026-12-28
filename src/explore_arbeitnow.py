@@ -5,7 +5,6 @@ import os
 import json
 
 from data_arbeitnow import get_dataframe
-from fetch_arbeitnow import parse_jsons
 
 pd.set_option('display.max_colwidth', None)
 pd.set_option('display.max_columns', None)
@@ -15,7 +14,6 @@ SNAPSHOT_DATE = "2026-12-24"
 DATA_RAW_API = Path(f"data/raw_api/{SNAPSHOT_DATE}")
 pages_num = 10
 
-# parse_jsons(pages_num)
 data = get_dataframe(SNAPSHOT_DATE, pages_num)
 
 junior_synonims_default = (
