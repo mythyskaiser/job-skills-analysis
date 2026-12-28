@@ -8,7 +8,6 @@ import time
 
 def parse_jsons(pages: int = 10):
     today = date.today()
-
     PARSED_JSON = f"data/raw_api/{today}/"
 
 
@@ -52,3 +51,9 @@ def parse_jsons(pages: int = 10):
         if page < pages:
             delay = random.uniform(2.0, 3.0)
             time.sleep(delay)
+
+def main() -> None:
+    parse_jsons()
+    
+if __name__ == "__main__":
+    main()

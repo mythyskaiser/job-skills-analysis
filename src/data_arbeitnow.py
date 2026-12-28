@@ -18,4 +18,5 @@ def get_dataframe(SNAPSHOT_DATE: str = "2026-12-24", pages_num: int = 10) -> pd.
         raw_data_df = pd.DataFrame(raw_data["data"])
         print(raw_data_df.shape)
         data = pd.concat([data, raw_data_df], ignore_index=True)
+    data = data.drop_duplicates(subset=["slug"])
     return data

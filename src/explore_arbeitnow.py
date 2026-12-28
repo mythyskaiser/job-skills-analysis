@@ -15,7 +15,7 @@ SNAPSHOT_DATE = "2026-12-24"
 DATA_RAW_API = Path(f"data/raw_api/{SNAPSHOT_DATE}")
 pages_num = 10
 
-parse_jsons(pages_num)
+# parse_jsons(pages_num)
 data = get_dataframe(SNAPSHOT_DATE, pages_num)
 
 junior_synonims_default = (
